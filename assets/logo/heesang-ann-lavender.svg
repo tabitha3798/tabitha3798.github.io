@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-4 -4 1132 140" width="1132" height="140" role="img" aria-label="HEESANG ANN">
+  <!-- Lavender extruded wordmark, same geometry as heesang-ann.svg -->
+  <defs>
+    <g id="word" fill-rule="evenodd">
+      <path d="M0 0H28V46H72V0H100V120H72V72H28V120H0Z"/>
+      <path transform="translate(114 0)" d="M0 0H80V26H28V47H72V73H28V94H80V120H0Z"/>
+      <path transform="translate(208 0)" d="M0 0H80V26H28V47H72V73H28V94H80V120H0Z"/>
+      <path transform="translate(302 0)" d="M0 0H84V26H28V47H84V120H0V94H56V73H0Z"/>
+      <path transform="translate(400 0)" d="M40 0H72L112 120H82L74 94H38L30 120H0Z M46 70H66L56 38Z"/>
+      <path transform="translate(526 0)" d="M0 0H28L72 74V0H100V120H72L28 46V120H0Z"/>
+      <path transform="translate(640 0)" d="M0 0H90V26H28V94H62V73H46V50H90V120H0Z"/>
+      <path transform="translate(774 0)" d="M40 0H72L112 120H82L74 94H38L30 120H0Z M46 70H66L56 38Z"/>
+      <path transform="translate(900 0)" d="M0 0H28L72 74V0H100V120H72L28 46V120H0Z"/>
+      <path transform="translate(1014 0)" d="M0 0H28L72 74V0H100V120H72L28 46V120H0Z"/>
+    </g>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eee6ff"/>
+      <stop offset="0.45" stop-color="#d6c6fb"/>
+      <stop offset="1" stop-color="#bda6f4"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9b7fd8"/>
+      <stop offset="1" stop-color="#3e2b70"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#side)">
+    <use xlink:href="#word" transform="translate(12 12)"/>
+    <use xlink:href="#word" transform="translate(11 11)"/>
+    <use xlink:href="#word" transform="translate(10 10)"/>
+    <use xlink:href="#word" transform="translate(9 9)"/>
+    <use xlink:href="#word" transform="translate(8 8)"/>
+    <use xlink:href="#word" transform="translate(7 7)"/>
+    <use xlink:href="#word" transform="translate(6 6)"/>
+    <use xlink:href="#word" transform="translate(5 5)"/>
+    <use xlink:href="#word" transform="translate(4 4)"/>
+    <use xlink:href="#word" transform="translate(3 3)"/>
+    <use xlink:href="#word" transform="translate(2 2)"/>
+    <use xlink:href="#word" transform="translate(1 1)"/>
+  </g>
+  <use xlink:href="#word" fill="url(#face)"/>
+  <use xlink:href="#word" fill="none" stroke="#f8f5ff" stroke-opacity="0.6" stroke-width="2" transform="translate(-1 -1)"/>
+</svg>

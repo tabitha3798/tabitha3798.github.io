@@ -1,0 +1,172 @@
+/* Colors and type follow the Violet Exchange design system (dark theme). */
+:root {
+  --bg: #000000;
+  --ink: #f4f4f7;
+  --ink-soft: #c3c5d3;
+  --gray: #9a9db0;
+  --gray-dim: #6f7285;
+  --line: #2a2c35;
+  --purple-text: #a585ff;
+  --purple-line: #b49cff;
+  --purple-subtle: rgba(133, 91, 251, 0.24);
+  --neutral-subtle: rgba(148, 151, 169, 0.16);
+  --font: "IBM Plex Sans Condensed", Helvetica, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --label-w: 100px;
+  --col-w: 800px;
+  --portrait-w: 100px;
+  --portrait-h: 125px;
+  --text: 16px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+a { color: var(--purple-text); text-decoration: none; }
+a:hover { color: var(--purple-line); text-decoration: underline; }
+strong, b { font-weight: 600; }
+.mono { font-family: var(--mono); }
+.muted { color: var(--gray); }
+
+/* Fixed-width centre column (800px); only the black side margins change with the window */
+.col {
+  width: var(--col-w);
+  max-width: 100%;
+  margin: 0 auto;
+  min-height: 100vh;
+  border-left: 1px solid var(--line);
+  border-right: 1px solid var(--line);
+}
+
+/* Header — the only horizontal rule on the page */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.site-header__inner {
+  height: 60px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.logo { display: flex; align-items: center; }
+.logo img { display: block; height: 12px; width: auto; }
+.logo:hover { color: var(--ink); text-decoration: none; }
+.nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; }
+.nav a { color: var(--gray); }
+.nav a:hover { color: var(--ink); text-decoration: none; }
+
+/* About */
+.about {
+  padding: 80px 40px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  align-items: flex-start;
+}
+.portrait {
+  flex: 0 0 var(--portrait-w);
+  width: var(--portrait-w);
+  height: var(--portrait-h);
+  /* keep the text column aligned with the blocks below */
+  margin-right: calc(var(--label-w) - var(--portrait-w));
+  border-radius: 8px;
+  object-fit: cover;
+}
+.about__body { flex: 999 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.about__name { display: flex; flex-direction: column; gap: 2px; }
+h1 { font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.5px; }
+.role { color: var(--purple-text); }
+/* --text (16px) keeps the bio at 4–5 lines in the 800px column; text-wrap and the &nbsp; before the
+   last word of each paragraph stop a single word sitting alone on the last line */
+.bio { color: var(--ink-soft); line-height: 1.7; text-wrap: pretty; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; }
+.chip { padding: 4px 10px; border-radius: 6px; background: var(--neutral-subtle); color: var(--ink-soft); }
+.chip--accent { background: var(--purple-subtle); color: var(--purple-text); }
+
+/* Two-column blocks: title column the width of the portrait */
+.block {
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+.block--last { padding-bottom: 72px; }
+.block > h2 {
+  flex: 0 0 var(--label-w);
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+.block > .rows, .block__body { flex: 999 1 360px; min-width: 0; }
+
+.rows { display: flex; flex-direction: column; gap: 10px; }
+.row { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.row__label { flex: 0 0 72px; }
+.row__label.mono { font-size: 14px; color: var(--gray); padding-top: 1px; }
+
+/* Publications */
+.pubs { display: flex; flex-direction: column; gap: 24px; }
+.tabs { display: flex; gap: 20px; font-size: 14px; margin-top: -4px; }
+.tab {
+  background: none;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  padding: 4px 0;
+  font: inherit;
+  color: var(--gray);
+  cursor: pointer;
+}
+.tab:hover { color: var(--ink); }
+.tab[aria-pressed="true"] { color: var(--purple-text); border-bottom-color: var(--purple-text); }
+.tab:focus-visible { outline: 2px solid var(--purple-text); outline-offset: 4px; }
+.pub-list { display: flex; flex-direction: column; gap: 24px; }
+.pub { display: flex; flex-direction: column; gap: 2px; }
+.pub[hidden] { display: none; }
+.pub__title { font-size: 17px; font-weight: 600; line-height: 1.4; }
+.pub__authors { color: var(--gray); font-size: 14px; }
+.pub__authors b { color: var(--ink); }
+.pub__venue { color: var(--purple-text); font-size: 14px; font-style: italic; }
+
+/* Contact */
+.contact { display: flex; flex-direction: column; gap: 20px; }
+.btn-outline {
+  align-self: flex-start;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--purple-line);
+  color: var(--purple-line);
+  font-weight: 600;
+  font-size: 15px;
+}
+.btn-outline:hover { background: var(--purple-subtle); color: var(--ink); text-decoration: none; }
+
+.site-footer { padding: 20px 40px 32px; color: var(--gray-dim); font-size: 12px; }
+
+/* Phone: drop the side margins */
+@media (max-width: 816px) {
+  .col { width: auto; border: 0; }
+  .site-header__inner { padding: 0 16px; }
+  .nav { gap: 16px; font-size: 14px; }
+  .about { padding: 48px 16px 24px; }
+  .block { padding: 28px 16px; }
+  .block > h2 { flex-basis: 100%; }
+  .site-footer { padding: 20px 16px 32px; }
+}
