@@ -36,6 +36,7 @@ a { color: var(--purple-text); text-decoration: none; }
 a:hover { color: var(--purple-line); text-decoration: underline; }
 strong, b { font-weight: 600; }
 .mono { font-family: var(--mono); }
+.nb { white-space: nowrap; } /* keep names like "Min-hwan Oh" from breaking at the hyphen */
 .muted { color: var(--gray); }
 
 /* Fixed-width centre column (800px); only the black side margins change with the window */
