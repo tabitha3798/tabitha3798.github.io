@@ -118,7 +118,8 @@ h1 { font-size: 30px; line-height: 1.2; font-weight: 700; letter-spacing: -0.5px
 .block > .rows, .block__body { flex: 999 1 360px; min-width: 0; }
 
 .rows { display: flex; flex-direction: column; gap: 10px; }
-.row { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+.row { display: flex; gap: 4px 24px; }
+.row > :last-child { flex: 1 1 0; min-width: 0; overflow-wrap: anywhere; }
 .row__label { flex: 0 0 72px; }
 .row__label.mono { font-size: 14px; color: var(--gray); padding-top: 1px; }
 
