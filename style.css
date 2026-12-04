@@ -1,15 +1,15 @@
-/* Colors and type follow the Violet Exchange design system (dark theme). */
+/* Colors: black background, sky-blue accent (--purple-* variables) and navy-tinted greys; type follows the Violet Exchange design system. */
 :root {
   --bg: #000000;
-  --ink: #f4f4f7;
-  --ink-soft: #c3c5d3;
-  --gray: #9a9db0;
-  --gray-dim: #6f7285;
-  --line: #2a2c35;
-  --purple-text: #a585ff;
-  --purple-line: #b49cff;
-  --purple-subtle: rgba(133, 91, 251, 0.24);
-  --neutral-subtle: rgba(148, 151, 169, 0.16);
+  --ink: #eef4fb;
+  --ink-soft: #c0cee0;
+  --gray: #8ea2bd;
+  --gray-dim: #5f7290;
+  --line: #1e2c4a;
+  --purple-text: #86b4f5;
+  --purple-line: #a8c9f8;
+  --purple-subtle: rgba(106, 154, 240, 0.22);
+  --neutral-subtle: rgba(140, 168, 210, 0.14);
   --font: "IBM Plex Sans Condensed", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
   --label-w: 100px;
